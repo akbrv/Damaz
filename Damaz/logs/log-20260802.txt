@@ -1,0 +1,1328 @@
+2026-08-02 01:36:10.432 +04:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-02 01:36:10.634 +04:00 [INF] Now listening on: https://localhost:7170
+2026-08-02 01:36:10.636 +04:00 [INF] Now listening on: http://localhost:5120
+2026-08-02 01:36:10.766 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-02 01:36:10.767 +04:00 [INF] Hosting environment: Development
+2026-08-02 01:36:10.768 +04:00 [INF] Content root path: C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz
+2026-08-02 11:39:04.065 +04:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-02 11:39:04.500 +04:00 [INF] Now listening on: https://localhost:7170
+2026-08-02 11:39:04.504 +04:00 [INF] Now listening on: http://localhost:5120
+2026-08-02 11:39:04.723 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-02 11:39:04.725 +04:00 [INF] Hosting environment: Development
+2026-08-02 11:39:04.727 +04:00 [INF] Content root path: C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz
+2026-08-02 11:39:07.176 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/ - null null
+2026-08-02 11:39:07.458 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/ - 404 null null 288.5742ms
+2026-08-02 11:39:07.472 +04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7170/, Response status code: 404
+2026-08-02 11:39:10.894 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/swagger/index.html - null null
+2026-08-02 11:39:10.974 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/swagger/index.html - 304 null null 79.4624ms
+2026-08-02 11:39:10.983 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/swagger/index.css - null null
+2026-08-02 11:39:10.983 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/swagger/swagger-ui.css - null null
+2026-08-02 11:39:10.983 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/swagger/swagger-ui-bundle.js - null null
+2026-08-02 11:39:11.010 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/swagger/swagger-ui.css - 304 null null 26.9205ms
+2026-08-02 11:39:11.010 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/swagger/swagger-ui-bundle.js - 304 null null 26.9121ms
+2026-08-02 11:39:11.010 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/swagger/index.css - 304 null null 27.1045ms
+2026-08-02 11:39:11.026 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/swagger/swagger-ui-standalone-preset.js - null null
+2026-08-02 11:39:11.034 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/swagger/index.js - null null
+2026-08-02 11:39:11.083 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-02 11:39:11.085 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/swagger/swagger-ui-standalone-preset.js - 304 null null 59.5941ms
+2026-08-02 11:39:11.087 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/swagger/index.js - 304 null null 53.0471ms
+2026-08-02 11:39:11.103 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/_framework/aspnetcore-browser-refresh.js - 200 14915 application/javascript; charset=utf-8 20.0551ms
+2026-08-02 11:39:11.113 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/_vs/browserLink - null null
+2026-08-02 11:39:11.165 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/_vs/browserLink - 200 null text/javascript; charset=UTF-8 51.5298ms
+2026-08-02 11:39:11.228 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/swagger/v1/swagger.json - null null
+2026-08-02 11:39:11.260 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 31.8869ms
+2026-08-02 11:44:34.399 +04:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-02 11:44:34.707 +04:00 [INF] Now listening on: https://localhost:7170
+2026-08-02 11:44:34.709 +04:00 [INF] Now listening on: http://localhost:5120
+2026-08-02 11:44:34.753 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-02 11:44:34.755 +04:00 [INF] Hosting environment: Development
+2026-08-02 11:44:34.756 +04:00 [INF] Content root path: C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz
+2026-08-02 11:44:39.007 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/ - null null
+2026-08-02 11:44:39.205 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/ - 404 null null 204.813ms
+2026-08-02 11:44:39.216 +04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7170/, Response status code: 404
+2026-08-02 11:44:42.280 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/swagger/index.html - null null
+2026-08-02 11:44:42.352 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/swagger/index.html - 304 null null 72.147ms
+2026-08-02 11:44:42.361 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/swagger/swagger-ui.css - null null
+2026-08-02 11:44:42.361 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/swagger/index.css - null null
+2026-08-02 11:44:42.361 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/swagger/swagger-ui-bundle.js - null null
+2026-08-02 11:44:42.381 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/swagger/index.css - 304 null null 20.0274ms
+2026-08-02 11:44:42.381 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/swagger/swagger-ui.css - 304 null null 20.1892ms
+2026-08-02 11:44:42.381 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/swagger/swagger-ui-bundle.js - 304 null null 20.0285ms
+2026-08-02 11:44:42.389 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/swagger/swagger-ui-standalone-preset.js - null null
+2026-08-02 11:44:42.392 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/swagger/index.js - null null
+2026-08-02 11:44:42.401 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-02 11:44:42.411 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/swagger/swagger-ui-standalone-preset.js - 304 null null 21.4025ms
+2026-08-02 11:44:42.414 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/swagger/index.js - 304 null null 21.9106ms
+2026-08-02 11:44:42.427 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/_framework/aspnetcore-browser-refresh.js - 200 14915 application/javascript; charset=utf-8 26.1242ms
+2026-08-02 11:44:42.448 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/_vs/browserLink - null null
+2026-08-02 11:44:42.483 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.9949ms
+2026-08-02 11:44:42.536 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/swagger/v1/swagger.json - null null
+2026-08-02 11:44:42.567 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 31.5976ms
+2026-08-02 11:44:46.314 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/api/auth - null null
+2026-08-02 11:44:46.323 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/api/auth - 404 null null 8.5689ms
+2026-08-02 11:44:46.329 +04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7170/api/auth, Response status code: 404
+2026-08-02 11:45:48.781 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/register - null null
+2026-08-02 11:45:48.787 +04:00 [INF] CORS policy execution successful.
+2026-08-02 11:45:48.789 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/register - 204 null null 29.6045ms
+2026-08-02 11:45:48.792 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/register - application/json 122
+2026-08-02 11:45:48.797 +04:00 [INF] CORS policy execution successful.
+2026-08-02 11:45:48.808 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Register (Damaz)'
+2026-08-02 11:45:48.833 +04:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Damaz.DTOs.Login.RegisterDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 11:45:50.542 +04:00 [INF] Executed DbCommand (55ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[Email] = @dto_Email) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-02 11:45:51.019 +04:00 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?' (Size = 100) (DbType = AnsiString), @p1='?' (Size = 100), @p2='?' (Size = 4000), @p3='?' (Size = 20) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Email], [FullName], [PasswordHash], [PhoneNumber])
+OUTPUT INSERTED.[Id], INSERTED.[CreatedAt], INSERTED.[IsActive]
+VALUES (@p0, @p1, @p2, @p3);
+2026-08-02 11:45:51.128 +04:00 [ERR] Failed executing DbCommand (14ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (DbType = DateTime2), @p5='?' (Size = 4000), @p6='?' (Size = 4000), @p7='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAt], [CreatedByIp], [ExpiresAt], [ReplacedByToken], [RevokedAt], [RevokedByIp], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+2026-08-02 11:45:51.158 +04:00 [ERR] An exception occurred in the database while saving changes for context type 'Damaz.Models.HeyvanAlqiSatqisiContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedByIp'.
+Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:fdfb6544-d12e-41e3-9536-33eeba740f7b
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedByIp'.
+Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:fdfb6544-d12e-41e3-9536-33eeba740f7b
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-08-02 11:48:22.155 +04:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-02 11:48:22.459 +04:00 [INF] Now listening on: https://localhost:7170
+2026-08-02 11:48:22.463 +04:00 [INF] Now listening on: http://localhost:5120
+2026-08-02 11:48:22.524 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-02 11:48:22.526 +04:00 [INF] Hosting environment: Development
+2026-08-02 11:48:22.527 +04:00 [INF] Content root path: C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz
+2026-08-02 11:49:08.230 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/register - null null
+2026-08-02 11:49:08.287 +04:00 [INF] CORS policy execution successful.
+2026-08-02 11:49:08.293 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/register - 204 null null 69.8002ms
+2026-08-02 11:49:08.300 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/register - application/json 113
+2026-08-02 11:49:08.309 +04:00 [INF] CORS policy execution successful.
+2026-08-02 11:49:08.362 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Register (Damaz)'
+2026-08-02 11:49:08.388 +04:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Damaz.DTOs.Login.RegisterDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 11:49:10.122 +04:00 [INF] Executed DbCommand (59ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[Email] = @dto_Email) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-02 11:49:10.634 +04:00 [INF] Executed DbCommand (6ms) [Parameters=[@p0='?' (Size = 100) (DbType = AnsiString), @p1='?' (Size = 100), @p2='?' (Size = 4000), @p3='?' (Size = 20) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Email], [FullName], [PasswordHash], [PhoneNumber])
+OUTPUT INSERTED.[Id], INSERTED.[CreatedAt], INSERTED.[IsActive]
+VALUES (@p0, @p1, @p2, @p3);
+2026-08-02 11:49:10.753 +04:00 [ERR] Failed executing DbCommand (7ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (DbType = DateTime2), @p5='?' (Size = 4000), @p6='?' (Size = 4000), @p7='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAt], [CreatedByIp], [ExpiresAt], [ReplacedByToken], [RevokedAt], [RevokedByIp], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+2026-08-02 11:49:10.790 +04:00 [ERR] An exception occurred in the database while saving changes for context type 'Damaz.Models.HeyvanAlqiSatqisiContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedByIp'.
+Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:caa2d569-e7dc-48e5-a3aa-c523a3f4a363
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedByIp'.
+Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:caa2d569-e7dc-48e5-a3aa-c523a3f4a363
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-08-02 11:49:28.456 +04:00 [INF] Executed action Damaz.Controllers.AuthController.Register (Damaz) in 20062.2056ms
+2026-08-02 11:49:28.460 +04:00 [INF] Executed endpoint 'Damaz.Controllers.AuthController.Register (Damaz)'
+2026-08-02 11:49:28.472 +04:00 [ERR] Gözlənilməz xəta baş verdi: An error occurred while saving the entity changes. See the inner exception for details.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedByIp'.
+Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:caa2d569-e7dc-48e5-a3aa-c523a3f4a363
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Damaz.Services.AuthService.GenerateAuthResponseAsync(User user, String ipAddress) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Services\AuthService.cs:line 99
+   at Damaz.Services.AuthService.RegisterAsync(RegisterDto dto, String ipAddress) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Services\AuthService.cs:line 51
+   at Damaz.Controllers.AuthController.Register(RegisterDto request) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Controllers\AuthController.cs:line 34
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-08-02 11:49:28.524 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7170/api/auth/register - 500 null application/json; charset=utf-8 20223.992ms
+2026-08-02 15:45:40.113 +04:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-02 15:45:40.142 +04:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2026-08-02 15:45:40.153 +04:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_getapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session', @LockMode = 'Exclusive';
+SELECT @result
+2026-08-02 15:45:40.196 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF OBJECT_ID(N'[__EFMigrationsHistory]') IS NULL
+BEGIN
+    CREATE TABLE [__EFMigrationsHistory] (
+        [MigrationId] nvarchar(150) NOT NULL,
+        [ProductVersion] nvarchar(32) NOT NULL,
+        CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+    );
+END;
+2026-08-02 15:45:40.203 +04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-02 15:45:40.205 +04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-02 15:45:40.212 +04:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-08-02 15:45:40.221 +04:00 [INF] Applying migration '20260802114530_UpdateRefreshToken_AddCreatedByIp'.
+2026-08-02 15:45:40.233 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20260802114530_UpdateRefreshToken_AddCreatedByIp', N'10.0.10');
+2026-08-02 15:45:40.236 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_releaseapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session';
+SELECT @result
+2026-08-02 15:46:43.784 +04:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-02 15:46:44.085 +04:00 [INF] Now listening on: https://localhost:7170
+2026-08-02 15:46:44.089 +04:00 [INF] Now listening on: http://localhost:5120
+2026-08-02 15:46:44.281 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-02 15:46:44.283 +04:00 [INF] Hosting environment: Development
+2026-08-02 15:46:44.285 +04:00 [INF] Content root path: C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz
+2026-08-02 15:47:40.723 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/register - null null
+2026-08-02 15:47:40.802 +04:00 [INF] CORS policy execution successful.
+2026-08-02 15:47:40.808 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/register - 204 null null 92.2075ms
+2026-08-02 15:47:40.815 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/register - application/json 110
+2026-08-02 15:47:40.826 +04:00 [INF] CORS policy execution successful.
+2026-08-02 15:47:40.892 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Register (Damaz)'
+2026-08-02 15:47:40.920 +04:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Damaz.DTOs.Login.RegisterDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 15:47:42.791 +04:00 [INF] Executed DbCommand (61ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[Email] = @dto_Email) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-02 15:47:43.324 +04:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?' (Size = 100) (DbType = AnsiString), @p1='?' (Size = 100), @p2='?' (Size = 4000), @p3='?' (Size = 20) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Email], [FullName], [PasswordHash], [PhoneNumber])
+OUTPUT INSERTED.[Id], INSERTED.[CreatedAt], INSERTED.[IsActive]
+VALUES (@p0, @p1, @p2, @p3);
+2026-08-02 15:47:43.450 +04:00 [ERR] Failed executing DbCommand (8ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (DbType = DateTime2), @p5='?' (Size = 4000), @p6='?' (Size = 4000), @p7='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAt], [CreatedByIp], [ExpiresAt], [ReplacedByToken], [RevokedAt], [RevokedByIp], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+2026-08-02 15:47:43.483 +04:00 [ERR] An exception occurred in the database while saving changes for context type 'Damaz.Models.HeyvanAlqiSatqisiContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedByIp'.
+Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:c251f05d-b935-4456-bd3b-10c92243ad59
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedByIp'.
+Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:c251f05d-b935-4456-bd3b-10c92243ad59
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-08-02 15:49:14.604 +04:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-02 15:49:14.935 +04:00 [INF] Now listening on: https://localhost:7170
+2026-08-02 15:49:14.937 +04:00 [INF] Now listening on: http://localhost:5120
+2026-08-02 15:49:14.977 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-02 15:49:14.978 +04:00 [INF] Hosting environment: Development
+2026-08-02 15:49:14.979 +04:00 [INF] Content root path: C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz
+2026-08-02 15:49:20.851 +04:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-02 15:49:21.154 +04:00 [INF] Now listening on: https://localhost:7170
+2026-08-02 15:49:21.156 +04:00 [INF] Now listening on: http://localhost:5120
+2026-08-02 15:49:21.204 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-02 15:49:21.205 +04:00 [INF] Hosting environment: Development
+2026-08-02 15:49:21.206 +04:00 [INF] Content root path: C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz
+2026-08-02 15:50:01.068 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/register - null null
+2026-08-02 15:50:01.116 +04:00 [INF] CORS policy execution successful.
+2026-08-02 15:50:01.120 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/register - 204 null null 57.024ms
+2026-08-02 15:50:01.125 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/register - application/json 117
+2026-08-02 15:50:01.132 +04:00 [INF] CORS policy execution successful.
+2026-08-02 15:50:01.184 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Register (Damaz)'
+2026-08-02 15:50:01.207 +04:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Damaz.DTOs.Login.RegisterDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 15:50:02.749 +04:00 [INF] Executed DbCommand (45ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[Email] = @dto_Email) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-02 15:50:36.205 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/register - null null
+2026-08-02 15:50:36.212 +04:00 [INF] CORS policy execution successful.
+2026-08-02 15:50:36.213 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/register - 499 null null 8.0145ms
+2026-08-02 15:50:36.215 +04:00 [INF] Executed action Damaz.Controllers.AuthController.Register (Damaz) in 35000.9524ms
+2026-08-02 15:50:36.216 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/register - null null
+2026-08-02 15:50:36.219 +04:00 [INF] Executed endpoint 'Damaz.Controllers.AuthController.Register (Damaz)'
+2026-08-02 15:50:36.221 +04:00 [INF] CORS policy execution successful.
+2026-08-02 15:50:36.222 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/register - 204 null null 6.2132ms
+2026-08-02 15:50:36.230 +04:00 [ERR] Gözlənilməz xəta baş verdi: Bu e-poçt ünvanı artıq qeydiyyatdan keçib.
+System.Exception: Bu e-poçt ünvanı artıq qeydiyyatdan keçib.
+   at Damaz.Services.AuthService.RegisterAsync(RegisterDto dto, String ipAddress) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Services\AuthService.cs:line 33
+   at Damaz.Controllers.AuthController.Register(RegisterDto request) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Controllers\AuthController.cs:line 34
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-08-02 15:50:38.207 +04:00 [ERR] An exception was thrown attempting to execute the error handler.
+System.OperationCanceledException: The operation was canceled.
+   at System.Threading.CancellationToken.ThrowOperationCanceledException()
+   at System.Threading.CancellationToken.ThrowIfCancellationRequested()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpResponsePipeWriter.FlushAsync(CancellationToken cancellationToken)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(PipeWriter pipeWriter, T rootValue, Int32 flushThreshold, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(PipeWriter pipeWriter, T rootValue, Int32 flushThreshold, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(PipeWriter pipeWriter, T rootValue, Int32 flushThreshold, CancellationToken cancellationToken, Object rootValueBoxed)
+   at Damaz.Middlewares.GlobalExceptionHandler.TryHandleAsync(HttpContext httpContext, Exception exception, CancellationToken cancellationToken) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Middlewares\GlobalExceptionHandler.cs:line 32
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.HandleException(HttpContext context, ExceptionDispatchInfo edi)
+2026-08-02 15:50:38.211 +04:00 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Bu e-poçt ünvanı artıq qeydiyyatdan keçib.
+   at Damaz.Services.AuthService.RegisterAsync(RegisterDto dto, String ipAddress) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Services\AuthService.cs:line 33
+   at Damaz.Controllers.AuthController.Register(RegisterDto request) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Controllers\AuthController.cs:line 34
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-08-02 15:50:38.218 +04:00 [ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Bu e-poçt ünvanı artıq qeydiyyatdan keçib.
+   at Damaz.Services.AuthService.RegisterAsync(RegisterDto dto, String ipAddress) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Services\AuthService.cs:line 33
+   at Damaz.Controllers.AuthController.Register(RegisterDto request) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Controllers\AuthController.cs:line 34
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.HandleException(HttpContext context, ExceptionDispatchInfo edi)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.HandleException(HttpContext context, ExceptionDispatchInfo edi)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-08-02 15:50:39.313 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7170/api/auth/register - 499 null application/problem+json 38188.0987ms
+2026-08-02 15:50:58.203 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/login - null null
+2026-08-02 15:50:58.205 +04:00 [INF] CORS policy execution successful.
+2026-08-02 15:50:58.206 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/login - 204 null null 3.9812ms
+2026-08-02 15:50:58.208 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/login - application/json 63
+2026-08-02 15:50:58.212 +04:00 [INF] CORS policy execution successful.
+2026-08-02 15:50:58.213 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Login (Damaz)'
+2026-08-02 15:50:58.223 +04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Damaz.DTOs.LoginDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 15:50:58.433 +04:00 [INF] Executed DbCommand (11ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u1].[Id], [u1].[CreatedAt], [u1].[Email], [u1].[FullName], [u1].[IsActive], [u1].[PasswordHash], [u1].[PhoneNumber], [s].[UserId], [s].[RoleId], [s].[Id], [s].[Name]
+FROM (
+    SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber]
+    FROM [Users] AS [u]
+    WHERE [u].[Email] = @dto_Email
+) AS [u1]
+LEFT JOIN (
+    SELECT [u0].[UserId], [u0].[RoleId], [r].[Id], [r].[Name]
+    FROM [UserRoles] AS [u0]
+    INNER JOIN [Roles] AS [r] ON [u0].[RoleId] = [r].[Id]
+) AS [s] ON [u1].[Id] = [s].[UserId]
+ORDER BY [u1].[Id], [s].[UserId], [s].[RoleId]
+2026-08-02 15:50:58.935 +04:00 [ERR] Failed executing DbCommand (7ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (DbType = DateTime2), @p5='?' (Size = 4000), @p6='?' (Size = 4000), @p7='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAt], [CreatedByIp], [ExpiresAt], [ReplacedByToken], [RevokedAt], [RevokedByIp], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+2026-08-02 15:50:58.955 +04:00 [ERR] An exception occurred in the database while saving changes for context type 'Damaz.Models.HeyvanAlqiSatqisiContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedByIp'.
+Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:801fedb3-1abb-43a2-878f-5903b5668ba9
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedByIp'.
+Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:801fedb3-1abb-43a2-878f-5903b5668ba9
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-08-02 15:54:14.323 +04:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-02 15:54:14.348 +04:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2026-08-02 15:54:14.362 +04:00 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_getapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session', @LockMode = 'Exclusive';
+SELECT @result
+2026-08-02 15:54:14.400 +04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF OBJECT_ID(N'[__EFMigrationsHistory]') IS NULL
+BEGIN
+    CREATE TABLE [__EFMigrationsHistory] (
+        [MigrationId] nvarchar(150) NOT NULL,
+        [ProductVersion] nvarchar(32) NOT NULL,
+        CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+    );
+END;
+2026-08-02 15:54:14.405 +04:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-02 15:54:14.405 +04:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-02 15:54:14.408 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-08-02 15:54:14.414 +04:00 [INF] Applying migration '20260802115403_FixCreatedByIpColumn'.
+2026-08-02 15:54:14.422 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20260802115403_FixCreatedByIpColumn', N'10.0.10');
+2026-08-02 15:54:14.426 +04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_releaseapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session';
+SELECT @result
+2026-08-02 15:56:48.195 +04:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-02 15:56:48.453 +04:00 [INF] Now listening on: https://localhost:7170
+2026-08-02 15:56:48.456 +04:00 [INF] Now listening on: http://localhost:5120
+2026-08-02 15:56:48.500 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-02 15:56:48.501 +04:00 [INF] Hosting environment: Development
+2026-08-02 15:56:48.503 +04:00 [INF] Content root path: C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz
+2026-08-02 15:57:07.227 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/login - null null
+2026-08-02 15:57:07.275 +04:00 [INF] CORS policy execution successful.
+2026-08-02 15:57:07.281 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/login - 204 null null 59.9346ms
+2026-08-02 15:57:07.286 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/login - application/json 63
+2026-08-02 15:57:07.293 +04:00 [INF] CORS policy execution successful.
+2026-08-02 15:57:07.346 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Login (Damaz)'
+2026-08-02 15:57:07.371 +04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Damaz.DTOs.LoginDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 15:57:09.090 +04:00 [INF] Executed DbCommand (58ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u1].[Id], [u1].[CreatedAt], [u1].[Email], [u1].[FullName], [u1].[IsActive], [u1].[PasswordHash], [u1].[PhoneNumber], [s].[UserId], [s].[RoleId], [s].[Id], [s].[Name]
+FROM (
+    SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber]
+    FROM [Users] AS [u]
+    WHERE [u].[Email] = @dto_Email
+) AS [u1]
+LEFT JOIN (
+    SELECT [u0].[UserId], [u0].[RoleId], [r].[Id], [r].[Name]
+    FROM [UserRoles] AS [u0]
+    INNER JOIN [Roles] AS [r] ON [u0].[RoleId] = [r].[Id]
+) AS [s] ON [u1].[Id] = [s].[UserId]
+ORDER BY [u1].[Id], [s].[UserId], [s].[RoleId]
+2026-08-02 15:57:09.633 +04:00 [ERR] Failed executing DbCommand (7ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (DbType = DateTime2), @p5='?' (Size = 4000), @p6='?' (Size = 4000), @p7='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAt], [CreatedByIp], [ExpiresAt], [ReplacedByToken], [RevokedAt], [RevokedByIp], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+2026-08-02 15:57:09.667 +04:00 [ERR] An exception occurred in the database while saving changes for context type 'Damaz.Models.HeyvanAlqiSatqisiContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:5f173087-826d-4b2d-ae01-04e477a6080a
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:5f173087-826d-4b2d-ae01-04e477a6080a
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-08-02 15:57:16.131 +04:00 [INF] Executed action Damaz.Controllers.AuthController.Login (Damaz) in 8753.8591ms
+2026-08-02 15:57:16.133 +04:00 [INF] Executed endpoint 'Damaz.Controllers.AuthController.Login (Damaz)'
+2026-08-02 15:57:16.142 +04:00 [ERR] Gözlənilməz xəta baş verdi: An error occurred while saving the entity changes. See the inner exception for details.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:5f173087-826d-4b2d-ae01-04e477a6080a
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Damaz.Services.AuthService.GenerateAuthResponseAsync(User user, String ipAddress) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Services\AuthService.cs:line 99
+   at Damaz.Services.AuthService.LoginAsync(LoginDto dto, String ipAddress) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Services\AuthService.cs:line 66
+   at Damaz.Controllers.AuthController.Login(LoginDto request) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Controllers\AuthController.cs:line 45
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-08-02 15:57:16.184 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7170/api/auth/login - 500 null application/json; charset=utf-8 8898.1335ms
+2026-08-02 15:57:23.189 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/login - null null
+2026-08-02 15:57:23.192 +04:00 [INF] CORS policy execution successful.
+2026-08-02 15:57:23.193 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/login - 204 null null 4.0162ms
+2026-08-02 15:57:23.194 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/login - application/json 63
+2026-08-02 15:57:23.197 +04:00 [INF] CORS policy execution successful.
+2026-08-02 15:57:23.199 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Login (Damaz)'
+2026-08-02 15:57:23.200 +04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Damaz.DTOs.LoginDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 15:57:23.225 +04:00 [INF] Executed DbCommand (1ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u1].[Id], [u1].[CreatedAt], [u1].[Email], [u1].[FullName], [u1].[IsActive], [u1].[PasswordHash], [u1].[PhoneNumber], [s].[UserId], [s].[RoleId], [s].[Id], [s].[Name]
+FROM (
+    SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber]
+    FROM [Users] AS [u]
+    WHERE [u].[Email] = @dto_Email
+) AS [u1]
+LEFT JOIN (
+    SELECT [u0].[UserId], [u0].[RoleId], [r].[Id], [r].[Name]
+    FROM [UserRoles] AS [u0]
+    INNER JOIN [Roles] AS [r] ON [u0].[RoleId] = [r].[Id]
+) AS [s] ON [u1].[Id] = [s].[UserId]
+ORDER BY [u1].[Id], [s].[UserId], [s].[RoleId]
+2026-08-02 15:57:23.473 +04:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (DbType = DateTime2), @p5='?' (Size = 4000), @p6='?' (Size = 4000), @p7='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAt], [CreatedByIp], [ExpiresAt], [ReplacedByToken], [RevokedAt], [RevokedByIp], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+2026-08-02 15:57:23.478 +04:00 [ERR] An exception occurred in the database while saving changes for context type 'Damaz.Models.HeyvanAlqiSatqisiContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:5f173087-826d-4b2d-ae01-04e477a6080a
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:5f173087-826d-4b2d-ae01-04e477a6080a
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-08-02 15:57:44.405 +04:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-02 15:57:44.689 +04:00 [INF] Now listening on: https://localhost:7170
+2026-08-02 15:57:44.692 +04:00 [INF] Now listening on: http://localhost:5120
+2026-08-02 15:57:44.739 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-02 15:57:44.740 +04:00 [INF] Hosting environment: Development
+2026-08-02 15:57:44.741 +04:00 [INF] Content root path: C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz
+2026-08-02 15:57:49.568 +04:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-02 15:57:49.969 +04:00 [INF] Now listening on: https://localhost:7170
+2026-08-02 15:57:49.972 +04:00 [INF] Now listening on: http://localhost:5120
+2026-08-02 15:57:50.063 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-02 15:57:50.065 +04:00 [INF] Hosting environment: Development
+2026-08-02 15:57:50.067 +04:00 [INF] Content root path: C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz
+2026-08-02 15:57:51.672 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/ - null null
+2026-08-02 15:57:51.971 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/ - 404 null null 307.7472ms
+2026-08-02 15:57:51.982 +04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7170/, Response status code: 404
+2026-08-02 15:58:29.797 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/register - null null
+2026-08-02 15:58:29.808 +04:00 [INF] CORS policy execution successful.
+2026-08-02 15:58:29.811 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/register - 204 null null 14.1353ms
+2026-08-02 15:58:29.814 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/register - application/json 111
+2026-08-02 15:58:29.824 +04:00 [INF] CORS policy execution successful.
+2026-08-02 15:58:29.832 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Register (Damaz)'
+2026-08-02 15:58:29.860 +04:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Damaz.DTOs.Login.RegisterDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 15:58:31.565 +04:00 [INF] Executed DbCommand (56ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[Email] = @dto_Email) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-02 15:58:32.072 +04:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?' (Size = 100) (DbType = AnsiString), @p1='?' (Size = 100), @p2='?' (Size = 4000), @p3='?' (Size = 20) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Email], [FullName], [PasswordHash], [PhoneNumber])
+OUTPUT INSERTED.[Id], INSERTED.[CreatedAt], INSERTED.[IsActive]
+VALUES (@p0, @p1, @p2, @p3);
+2026-08-02 15:58:32.179 +04:00 [ERR] Failed executing DbCommand (7ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (DbType = DateTime2), @p5='?' (Size = 4000), @p6='?' (Size = 4000), @p7='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAt], [CreatedByIp], [ExpiresAt], [ReplacedByToken], [RevokedAt], [RevokedByIp], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+2026-08-02 15:58:32.212 +04:00 [ERR] An exception occurred in the database while saving changes for context type 'Damaz.Models.HeyvanAlqiSatqisiContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:0b845f03-ca3e-475d-8218-1cd74494724a
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'ReplacedByToken'.
+Invalid column name 'RevokedAt'.
+Invalid column name 'RevokedByIp'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__195_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:0b845f03-ca3e-475d-8218-1cd74494724a
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-08-02 16:01:33.467 +04:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-02 16:01:33.733 +04:00 [INF] Now listening on: https://localhost:7170
+2026-08-02 16:01:33.736 +04:00 [INF] Now listening on: http://localhost:5120
+2026-08-02 16:01:33.872 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-02 16:01:33.874 +04:00 [INF] Hosting environment: Development
+2026-08-02 16:01:33.874 +04:00 [INF] Content root path: C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz
+2026-08-02 16:01:47.230 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/register - null null
+2026-08-02 16:01:47.285 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:01:47.291 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/register - 204 null null 67.3178ms
+2026-08-02 16:01:47.296 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/register - application/json 111
+2026-08-02 16:01:47.303 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:01:47.349 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Register (Damaz)'
+2026-08-02 16:01:47.373 +04:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Damaz.DTOs.Login.RegisterDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 16:01:48.987 +04:00 [INF] Executed DbCommand (56ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[Email] = @dto_Email) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-02 16:01:59.108 +04:00 [INF] Executed action Damaz.Controllers.AuthController.Register (Damaz) in 11727.103ms
+2026-08-02 16:01:59.112 +04:00 [INF] Executed endpoint 'Damaz.Controllers.AuthController.Register (Damaz)'
+2026-08-02 16:01:59.119 +04:00 [ERR] Gözlənilməz xəta baş verdi: Bu e-poçt ünvanı artıq qeydiyyatdan keçib.
+System.Exception: Bu e-poçt ünvanı artıq qeydiyyatdan keçib.
+   at Damaz.Services.AuthService.RegisterAsync(RegisterDto dto, String ipAddress) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Services\AuthService.cs:line 33
+   at Damaz.Controllers.AuthController.Register(RegisterDto request) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Controllers\AuthController.cs:line 34
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-08-02 16:01:59.166 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7170/api/auth/register - 500 null application/json; charset=utf-8 11870.1507ms
+2026-08-02 16:02:18.088 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/register - null null
+2026-08-02 16:02:18.092 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:02:18.093 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/register - 204 null null 4.4782ms
+2026-08-02 16:02:18.095 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/register - application/json 106
+2026-08-02 16:02:18.099 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:02:18.101 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Register (Damaz)'
+2026-08-02 16:02:18.103 +04:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Damaz.DTOs.Login.RegisterDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 16:02:18.124 +04:00 [INF] Executed DbCommand (6ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[Email] = @dto_Email) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-02 16:02:18.576 +04:00 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?' (Size = 100) (DbType = AnsiString), @p1='?' (Size = 100), @p2='?' (Size = 4000), @p3='?' (Size = 20) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Email], [FullName], [PasswordHash], [PhoneNumber])
+OUTPUT INSERTED.[Id], INSERTED.[CreatedAt], INSERTED.[IsActive]
+VALUES (@p0, @p1, @p2, @p3);
+2026-08-02 16:02:18.682 +04:00 [INF] Executed DbCommand (10ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (DbType = DateTime2), @p5='?' (Size = 4000), @p6='?' (Size = 4000), @p7='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAt], [CreatedByIp], [ExpiresAt], [ReplacedByToken], [RevokedAt], [RevokedByIp], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+2026-08-02 16:02:18.702 +04:00 [ERR] An exception occurred in the database while saving changes for context type 'Damaz.Models.HeyvanAlqiSatqisiContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> System.InvalidCastException: Unable to cast object of type 'System.Guid' to type 'System.Int32'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Int32()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetInt32(Int32 i)
+   at lambda_method249(Closure, DbDataReader, Int32)
+   at Microsoft.EntityFrameworkCore.RelationalPropertyExtensions.GetReaderFieldValue(IProperty property, RelationalDataReader relationalReader, Int32 ordinal, Boolean detailedErrorsEnabled)
+   at Microsoft.EntityFrameworkCore.Update.ModificationCommand.PropagateResults(RelationalDataReader relationalReader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> System.InvalidCastException: Unable to cast object of type 'System.Guid' to type 'System.Int32'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Int32()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetInt32(Int32 i)
+   at lambda_method249(Closure, DbDataReader, Int32)
+   at Microsoft.EntityFrameworkCore.RelationalPropertyExtensions.GetReaderFieldValue(IProperty property, RelationalDataReader relationalReader, Int32 ordinal, Boolean detailedErrorsEnabled)
+   at Microsoft.EntityFrameworkCore.Update.ModificationCommand.PropagateResults(RelationalDataReader relationalReader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-08-02 16:06:16.443 +04:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-02 16:06:16.729 +04:00 [INF] Now listening on: https://localhost:7170
+2026-08-02 16:06:16.732 +04:00 [INF] Now listening on: http://localhost:5120
+2026-08-02 16:06:16.900 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-02 16:06:16.901 +04:00 [INF] Hosting environment: Development
+2026-08-02 16:06:16.902 +04:00 [INF] Content root path: C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz
+2026-08-02 16:06:44.617 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/register - null null
+2026-08-02 16:06:44.668 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:06:44.672 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/register - 204 null null 60.9957ms
+2026-08-02 16:06:44.678 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/register - application/json 110
+2026-08-02 16:06:44.685 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:06:44.734 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Register (Damaz)'
+2026-08-02 16:06:44.759 +04:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Damaz.DTOs.Login.RegisterDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 16:06:46.362 +04:00 [INF] Executed DbCommand (69ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[Email] = @dto_Email) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-02 16:06:46.840 +04:00 [INF] Executed DbCommand (10ms) [Parameters=[@p0='?' (Size = 100) (DbType = AnsiString), @p1='?' (Size = 100), @p2='?' (Size = 4000), @p3='?' (Size = 20) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Email], [FullName], [PasswordHash], [PhoneNumber])
+OUTPUT INSERTED.[Id], INSERTED.[CreatedAt], INSERTED.[IsActive]
+VALUES (@p0, @p1, @p2, @p3);
+2026-08-02 16:06:46.946 +04:00 [INF] Executed DbCommand (17ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Boolean), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAt], [CreatedByIp], [ExpiresAt], [IsRevoked], [ReasonRevoked], [ReplacedByToken], [RevokedAt], [RevokedByIp], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+2026-08-02 16:13:40.203 +04:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-02 16:13:40.522 +04:00 [INF] Now listening on: https://localhost:7170
+2026-08-02 16:13:40.524 +04:00 [INF] Now listening on: http://localhost:5120
+2026-08-02 16:13:40.713 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-02 16:13:40.715 +04:00 [INF] Hosting environment: Development
+2026-08-02 16:13:40.716 +04:00 [INF] Content root path: C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz
+2026-08-02 16:13:51.778 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/register - null null
+2026-08-02 16:13:51.826 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:13:51.830 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/register - 204 null null 57.6404ms
+2026-08-02 16:13:51.835 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/register - application/json 111
+2026-08-02 16:13:51.842 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:13:51.889 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Register (Damaz)'
+2026-08-02 16:13:51.911 +04:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Damaz.DTOs.Login.RegisterDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 16:13:53.558 +04:00 [INF] Executed DbCommand (64ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[Email] = @dto_Email) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-02 16:13:54.059 +04:00 [INF] Executed DbCommand (8ms) [Parameters=[@p0='?' (Size = 100) (DbType = AnsiString), @p1='?' (Size = 100), @p2='?' (Size = 4000), @p3='?' (Size = 20) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Email], [FullName], [PasswordHash], [PhoneNumber])
+OUTPUT INSERTED.[Id], INSERTED.[CreatedAt], INSERTED.[IsActive]
+VALUES (@p0, @p1, @p2, @p3);
+2026-08-02 16:13:54.180 +04:00 [INF] Executed DbCommand (12ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Boolean), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAt], [CreatedByIp], [ExpiresAt], [IsRevoked], [ReasonRevoked], [ReplacedByToken], [RevokedAt], [RevokedByIp], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+2026-08-02 16:13:54.220 +04:00 [INF] Executing OkObjectResult, writing value of type 'Damaz.DTOs.AuthResponseDto'.
+2026-08-02 16:13:54.241 +04:00 [INF] Executed action Damaz.Controllers.AuthController.Register (Damaz) in 2322.4232ms
+2026-08-02 16:13:54.243 +04:00 [INF] Executed endpoint 'Damaz.Controllers.AuthController.Register (Damaz)'
+2026-08-02 16:13:54.255 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7170/api/auth/register - 200 null application/json; charset=utf-8 2419.5221ms
+2026-08-02 16:14:16.981 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/login - null null
+2026-08-02 16:14:16.984 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:14:16.985 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/login - 204 null null 4.3651ms
+2026-08-02 16:14:16.987 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/login - application/json 58
+2026-08-02 16:14:16.990 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:14:16.992 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Login (Damaz)'
+2026-08-02 16:14:17.002 +04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Damaz.DTOs.LoginDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 16:14:17.175 +04:00 [INF] Executed DbCommand (10ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u1].[Id], [u1].[CreatedAt], [u1].[Email], [u1].[FullName], [u1].[IsActive], [u1].[PasswordHash], [u1].[PhoneNumber], [s].[UserId], [s].[RoleId], [s].[Id], [s].[Name]
+FROM (
+    SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber]
+    FROM [Users] AS [u]
+    WHERE [u].[Email] = @dto_Email
+) AS [u1]
+LEFT JOIN (
+    SELECT [u0].[UserId], [u0].[RoleId], [r].[Id], [r].[Name]
+    FROM [UserRoles] AS [u0]
+    INNER JOIN [Roles] AS [r] ON [u0].[RoleId] = [r].[Id]
+) AS [s] ON [u1].[Id] = [s].[UserId]
+ORDER BY [u1].[Id], [s].[UserId], [s].[RoleId]
+2026-08-02 16:14:17.431 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Boolean), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAt], [CreatedByIp], [ExpiresAt], [IsRevoked], [ReasonRevoked], [ReplacedByToken], [RevokedAt], [RevokedByIp], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+2026-08-02 16:14:17.435 +04:00 [INF] Executing OkObjectResult, writing value of type 'Damaz.DTOs.AuthResponseDto'.
+2026-08-02 16:14:17.437 +04:00 [INF] Executed action Damaz.Controllers.AuthController.Login (Damaz) in 434.0229ms
+2026-08-02 16:14:17.439 +04:00 [INF] Executed endpoint 'Damaz.Controllers.AuthController.Login (Damaz)'
+2026-08-02 16:14:17.440 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7170/api/auth/login - 200 null application/json; charset=utf-8 453.5235ms
+2026-08-02 16:22:50.174 +04:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-02 16:22:50.431 +04:00 [INF] Now listening on: https://localhost:7170
+2026-08-02 16:22:50.433 +04:00 [INF] Now listening on: http://localhost:5120
+2026-08-02 16:22:50.587 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-02 16:22:50.588 +04:00 [INF] Hosting environment: Development
+2026-08-02 16:22:50.588 +04:00 [INF] Content root path: C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz
+2026-08-02 16:23:18.620 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/login - null null
+2026-08-02 16:23:18.670 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:23:18.676 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/login - 204 null null 61.8546ms
+2026-08-02 16:23:18.681 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/login - application/json 63
+2026-08-02 16:23:18.689 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:23:18.736 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Login (Damaz)'
+2026-08-02 16:23:18.761 +04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Damaz.DTOs.LoginDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 16:23:20.476 +04:00 [INF] Executed DbCommand (62ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u1].[Id], [u1].[CreatedAt], [u1].[Email], [u1].[FullName], [u1].[IsActive], [u1].[PasswordHash], [u1].[PhoneNumber], [s].[UserId], [s].[RoleId], [s].[Id], [s].[Name]
+FROM (
+    SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber]
+    FROM [Users] AS [u]
+    WHERE [u].[Email] = @dto_Email
+) AS [u1]
+LEFT JOIN (
+    SELECT [u0].[UserId], [u0].[RoleId], [r].[Id], [r].[Name]
+    FROM [UserRoles] AS [u0]
+    INNER JOIN [Roles] AS [r] ON [u0].[RoleId] = [r].[Id]
+) AS [s] ON [u1].[Id] = [s].[UserId]
+ORDER BY [u1].[Id], [s].[UserId], [s].[RoleId]
+2026-08-02 16:23:21.005 +04:00 [INF] Executed DbCommand (8ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Boolean), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAt], [CreatedByIp], [ExpiresAt], [IsRevoked], [ReasonRevoked], [ReplacedByToken], [RevokedAt], [RevokedByIp], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+2026-08-02 16:23:21.058 +04:00 [INF] Executing OkObjectResult, writing value of type 'Damaz.DTOs.AuthResponseDto'.
+2026-08-02 16:23:21.074 +04:00 [INF] Executed action Damaz.Controllers.AuthController.Login (Damaz) in 2307.7568ms
+2026-08-02 16:23:21.076 +04:00 [INF] Executed endpoint 'Damaz.Controllers.AuthController.Login (Damaz)'
+2026-08-02 16:23:21.091 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7170/api/auth/login - 200 null application/json; charset=utf-8 2410.3556ms
+2026-08-02 16:23:21.116 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/get-profile - null null
+2026-08-02 16:23:21.123 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:23:21.124 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/get-profile - 204 null null 8.3333ms
+2026-08-02 16:23:21.127 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/api/auth/get-profile - application/json null
+2026-08-02 16:23:21.136 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:23:21.195 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/api/auth/get-profile - 404 0 null 68.0932ms
+2026-08-02 16:23:21.202 +04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7170/api/auth/get-profile, Response status code: 404
+2026-08-02 16:23:33.207 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/login - null null
+2026-08-02 16:23:33.212 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:23:33.213 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/login - 204 null null 6.6187ms
+2026-08-02 16:23:33.216 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/login - application/json 55
+2026-08-02 16:23:33.222 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:23:33.226 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Login (Damaz)'
+2026-08-02 16:23:33.228 +04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Damaz.DTOs.LoginDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 16:23:33.241 +04:00 [INF] Executed DbCommand (1ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u1].[Id], [u1].[CreatedAt], [u1].[Email], [u1].[FullName], [u1].[IsActive], [u1].[PasswordHash], [u1].[PhoneNumber], [s].[UserId], [s].[RoleId], [s].[Id], [s].[Name]
+FROM (
+    SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber]
+    FROM [Users] AS [u]
+    WHERE [u].[Email] = @dto_Email
+) AS [u1]
+LEFT JOIN (
+    SELECT [u0].[UserId], [u0].[RoleId], [r].[Id], [r].[Name]
+    FROM [UserRoles] AS [u0]
+    INNER JOIN [Roles] AS [r] ON [u0].[RoleId] = [r].[Id]
+) AS [s] ON [u1].[Id] = [s].[UserId]
+ORDER BY [u1].[Id], [s].[UserId], [s].[RoleId]
+2026-08-02 16:23:41.914 +04:00 [INF] Executed action Damaz.Controllers.AuthController.Login (Damaz) in 8683.4714ms
+2026-08-02 16:23:41.917 +04:00 [INF] Executed endpoint 'Damaz.Controllers.AuthController.Login (Damaz)'
+2026-08-02 16:23:41.924 +04:00 [ERR] Gözlənilməz xəta baş verdi: E-poçt və ya parol yalnışdır.
+System.Exception: E-poçt və ya parol yalnışdır.
+   at Damaz.Services.AuthService.LoginAsync(LoginDto dto, String ipAddress) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Services\AuthService.cs:line 61
+   at Damaz.Controllers.AuthController.Login(LoginDto request) in C:\Users\user\Desktop\C# Basic\Labaratoriya İşi_20\Damaz\Damaz\Controllers\AuthController.cs:line 45
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-08-02 16:23:41.963 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7170/api/auth/login - 500 null application/json; charset=utf-8 8747.019ms
+2026-08-02 16:23:59.540 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/login - null null
+2026-08-02 16:23:59.543 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:23:59.544 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/login - 204 null null 4.9596ms
+2026-08-02 16:23:59.547 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/login - application/json 63
+2026-08-02 16:23:59.550 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:23:59.550 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Login (Damaz)'
+2026-08-02 16:23:59.551 +04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Damaz.DTOs.LoginDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 16:23:59.650 +04:00 [INF] Executed DbCommand (16ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u1].[Id], [u1].[CreatedAt], [u1].[Email], [u1].[FullName], [u1].[IsActive], [u1].[PasswordHash], [u1].[PhoneNumber], [s].[UserId], [s].[RoleId], [s].[Id], [s].[Name]
+FROM (
+    SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber]
+    FROM [Users] AS [u]
+    WHERE [u].[Email] = @dto_Email
+) AS [u1]
+LEFT JOIN (
+    SELECT [u0].[UserId], [u0].[RoleId], [r].[Id], [r].[Name]
+    FROM [UserRoles] AS [u0]
+    INNER JOIN [Roles] AS [r] ON [u0].[RoleId] = [r].[Id]
+) AS [s] ON [u1].[Id] = [s].[UserId]
+ORDER BY [u1].[Id], [s].[UserId], [s].[RoleId]
+2026-08-02 16:23:59.898 +04:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Boolean), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAt], [CreatedByIp], [ExpiresAt], [IsRevoked], [ReasonRevoked], [ReplacedByToken], [RevokedAt], [RevokedByIp], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+2026-08-02 16:23:59.902 +04:00 [INF] Executing OkObjectResult, writing value of type 'Damaz.DTOs.AuthResponseDto'.
+2026-08-02 16:23:59.904 +04:00 [INF] Executed action Damaz.Controllers.AuthController.Login (Damaz) in 351.695ms
+2026-08-02 16:23:59.906 +04:00 [INF] Executed endpoint 'Damaz.Controllers.AuthController.Login (Damaz)'
+2026-08-02 16:23:59.907 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7170/api/auth/login - 200 null application/json; charset=utf-8 360.3585ms
+2026-08-02 16:23:59.937 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/get-profile - null null
+2026-08-02 16:23:59.940 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:23:59.941 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/get-profile - 204 null null 4.3654ms
+2026-08-02 16:23:59.946 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/api/auth/get-profile - application/json null
+2026-08-02 16:23:59.950 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:23:59.951 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/api/auth/get-profile - 404 0 null 5.2284ms
+2026-08-02 16:23:59.954 +04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7170/api/auth/get-profile, Response status code: 404
+2026-08-02 16:24:09.335 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/login - null null
+2026-08-02 16:24:09.338 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:24:09.339 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/login - 204 null null 3.9939ms
+2026-08-02 16:24:09.341 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7170/api/auth/login - application/json 63
+2026-08-02 16:24:09.344 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:24:09.345 +04:00 [INF] Executing endpoint 'Damaz.Controllers.AuthController.Login (Damaz)'
+2026-08-02 16:24:09.346 +04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Damaz.DTOs.LoginDto) on controller Damaz.Controllers.AuthController (Damaz).
+2026-08-02 16:24:09.350 +04:00 [INF] Executed DbCommand (1ms) [Parameters=[@dto_Email='?' (Size = 100) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u1].[Id], [u1].[CreatedAt], [u1].[Email], [u1].[FullName], [u1].[IsActive], [u1].[PasswordHash], [u1].[PhoneNumber], [s].[UserId], [s].[RoleId], [s].[Id], [s].[Name]
+FROM (
+    SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber]
+    FROM [Users] AS [u]
+    WHERE [u].[Email] = @dto_Email
+) AS [u1]
+LEFT JOIN (
+    SELECT [u0].[UserId], [u0].[RoleId], [r].[Id], [r].[Name]
+    FROM [UserRoles] AS [u0]
+    INNER JOIN [Roles] AS [r] ON [u0].[RoleId] = [r].[Id]
+) AS [s] ON [u1].[Id] = [s].[UserId]
+ORDER BY [u1].[Id], [s].[UserId], [s].[RoleId]
+2026-08-02 16:24:09.478 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Boolean), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [RefreshTokens] ([CreatedAt], [CreatedByIp], [ExpiresAt], [IsRevoked], [ReasonRevoked], [ReplacedByToken], [RevokedAt], [RevokedByIp], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+2026-08-02 16:24:09.481 +04:00 [INF] Executing OkObjectResult, writing value of type 'Damaz.DTOs.AuthResponseDto'.
+2026-08-02 16:24:09.482 +04:00 [INF] Executed action Damaz.Controllers.AuthController.Login (Damaz) in 135.0356ms
+2026-08-02 16:24:09.484 +04:00 [INF] Executed endpoint 'Damaz.Controllers.AuthController.Login (Damaz)'
+2026-08-02 16:24:09.485 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7170/api/auth/login - 200 null application/json; charset=utf-8 144.0397ms
+2026-08-02 16:24:09.518 +04:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7170/api/auth/get-profile - null null
+2026-08-02 16:24:09.522 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:24:09.524 +04:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7170/api/auth/get-profile - 204 null null 5.6078ms
+2026-08-02 16:24:09.526 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7170/api/auth/get-profile - application/json null
+2026-08-02 16:24:09.529 +04:00 [INF] CORS policy execution successful.
+2026-08-02 16:24:09.530 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7170/api/auth/get-profile - 404 0 null 4.4442ms
+2026-08-02 16:24:09.533 +04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7170/api/auth/get-profile, Response status code: 404

@@ -1,0 +1,41 @@
+# Visual Studio
+.vs/
+.vscode/
+
+# .NET
+bin/
+obj/
+
+# Build
+Debug/
+Release/
+
+# Visual Studio user files
+*.user
+*.suo
+*.rsuser
+*.sln.docstates
+
+# Logs
+*.log
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NuGet
+packages/
+
+# Temporary files
+*.tmp
+*.temp

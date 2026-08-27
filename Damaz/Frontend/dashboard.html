@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İstifadəçi Paneli - Damaz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0a3a2a;
+            --primary-light: #165c45;
+            --accent: #d4af37;
+            --accent-hover: #b8962c;
+            --bg-light: #f8fafc;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.1);
+            --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1);
+            --border-radius: 12px;
+            --success: #10b981;
+            --danger: #ef4444;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h1, h2, h3, .brand-name {
+            font-family: 'Playfair Display', serif;
+        }
+
+        header {
+            background-color: var(--card-bg);
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--primary);
+        }
+
+            .logo i {
+                font-size: 24px;
+                color: var(--accent);
+            }
+
+        .brand-name {
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .btn-add {
+            background: var(--accent);
+            color: white;
+            padding: 0.6rem 1.2rem;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+            font-size: 0.9rem;
+        }
+
+            .btn-add:hover {
+                background: var(--accent-hover);
+            }
+
+        .dashboard-container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+            width: 100%;
+        }
+
+        .profile-header {
+            background: var(--card-bg);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        .profile-info h1 {
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 0.3rem;
+        }
+
+            .profile-info h1 i {
+                color: var(--success);
+                font-size: 1.2rem;
+            }
+
+        .profile-info p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .profile-stats {
+            margin-left: auto;
+            display: flex;
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .stat-item strong {
+            display: block;
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+
+        .stat-item span {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .tabs {
+            display: flex;
+            gap: 2rem;
+            border-bottom: 2px solid var(--border-color);
+            margin-bottom: 2rem;
+        }
+
+        .tab-btn {
+            background: none;
+            border: none;
+            padding: 1rem 0;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            cursor: pointer;
+            position: relative;
+            font-family: 'Inter', sans-serif;
+        }
+
+            .tab-btn.active {
+                color: var(--primary);
+            }
+
+                .tab-btn.active::after {
+                    content: '';
+                    position: absolute;
+                    bottom: -2px;
+                    left: 0;
+                    width: 100%;
+                    height: 3px;
+                    background: var(--accent);
+                    border-radius: 3px 3px 0 0;
+                }
+
+            .tab-btn i {
+                margin-right: 5px;
+            }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.4s;
+        }
+
+            .tab-content.active {
+                display: block;
+            }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(5px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .listing-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .listing-card {
+            display: flex;
+            background: var(--card-bg);
+            border-radius: var(--border-radius);
+            padding: 1rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+            align-items: center;
+            gap: 1.5rem;
+            transition: 0.3s;
+        }
+
+            .listing-card:hover {
+                box-shadow: var(--shadow-md);
+                border-color: #cbd5e1;
+            }
+
+        .card-img {
+            width: 140px;
+            height: 100px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .card-details {
+            flex: 1;
+        }
+
+            .card-details h3 {
+                font-size: 1.2rem;
+                margin-bottom: 0.3rem;
+            }
+
+            .card-details .price {
+                color: var(--primary);
+                font-weight: 700;
+                font-size: 1.1rem;
+                margin-bottom: 0.5rem;
+            }
+
+        .card-meta {
+            display: flex;
+            gap: 1rem;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .status {
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .status-active {
+            background: #dcfce7;
+            color: #166534;
+        }
+
+        .status-inactive {
+            background: #f1f5f9;
+            color: #475569;
+        }
+
+        .status-favorite {
+            background: #fee2e2;
+            color: #b91c1c;
+        }
+
+        .card-actions {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .action-btn {
+            width: 35px;
+            height: 35px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            background: white;
+            color: var(--text-muted);
+            cursor: pointer;
+            transition: 0.2s;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+            .action-btn:hover {
+                background: var(--bg-light);
+                color: var(--primary);
+                border-color: var(--primary);
+            }
+
+            .action-btn.delete:hover {
+                color: var(--danger);
+                border-color: var(--danger);
+                background: #fef2f2;
+            }
+
+        .empty-state {
+            text-align: center;
+            padding: 4rem 2rem;
+            color: var(--text-muted);
+        }
+
+            .empty-state i {
+                font-size: 4rem;
+                color: var(--border-color);
+                margin-bottom: 1rem;
+            }
+
+        @media (max-width: 768px) {
+            .profile-header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .profile-stats {
+                margin: 1rem auto 0;
+                justify-content: center;
+                width: 100%;
+            }
+
+            .listing-card {
+                flex-direction: column;
+                align-items: stretch;
+                text-align: center;
+            }
+
+            .card-img {
+                width: 100%;
+                height: 180px;
+            }
+
+            .card-meta {
+                justify-content: center;
+            }
+
+            .card-actions {
+                justify-content: center;
+                margin-top: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-crown"></i>
+                <span class="brand-name">Damaz</span>
+            </a>
+            <div class="nav-actions">
+                <a href="create-listing.html" class="btn-add"><i class="fa-solid fa-plus"></i> Yeni Elan</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="profile-header">
+            <div class="avatar" id="userAvatar">...</div>
+            <div class="profile-info">
+                <h1 id="userFullName">Yüklənir... <i class="fa-solid fa-circle-check" title="Təsdiqlənmiş Hesab"></i></h1>
+                <p id="userEmail">E-poçt yüklənir...</p>
+            </div>
+            <div class="profile-stats">
+                <div class="stat-item">
+                    <strong id="activeListingsCount">0</strong>
+                    <span>Aktiv Elan</span>
+                </div>
+                <div class="stat-item">
+                    <strong id="favoritesCount">0</strong>
+                    <span>Favorit</span>
+                </div>
+            </div>
+        </section>
+
+        <nav class="tabs">
+            <button class="tab-btn active" onclick="switchTab('my-listings')">
+                <i class="fa-solid fa-list"></i> Mənim Elanlarım
+            </button>
+            <button class="tab-btn" onclick="switchTab('favorites')">
+                <i class="fa-solid fa-heart"></i> Sevimlilər
+            </button>
+            <button class="tab-btn" onclick="switchTab('settings')">
+                <i class="fa-solid fa-gear"></i> Tənzimləmələr
+            </button>
+        </nav>
+
+        <section id="my-listings" class="tab-content active">
+            <div class="listing-list" id="myListingsContainer">
+                <div class="empty-state">
+                    <i class="fa-solid fa-spinner fa-spin"></i>
+                    <h2>Elanlar yüklənir...</h2>
+                </div>
+            </div>
+        </section>
+
+        <!-- YENİLƏNDİ: Sevimlilər üçün konteyner -->
+        <section id="favorites" class="tab-content">
+            <div class="listing-list" id="favoritesContainer">
+                <div class="empty-state">
+                    <i class="fa-solid fa-spinner fa-spin"></i>
+                    <h2>Sevimlilər yüklənir...</h2>
+                </div>
+            </div>
+        </section>
+
+        <section id="settings" class="tab-content">
+            <div class="empty-state">
+                <i class="fa-solid fa-gears"></i>
+                <h2>Hesab Tənzimləmələri</h2>
+                <p>Şifrə dəyişdirmə və profil məlumatlarının yenilənməsi.</p>
+                <br>
+                <button onclick="logout()" style="background: var(--danger); color: white; border: none; padding: 0.8rem 1.5rem; border-radius: 8px; cursor: pointer; font-weight: 600;">
+                    <i class="fa-solid fa-right-from-bracket"></i> Hesabdan çıxış et
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const token = localStorage.getItem('damaz_token');
+
+            if (!token) {
+                window.location.href = 'auth.html';
+                return;
+            }
+
+            // 1. Profil məlumatlarını və Statistikaları çəkirik
+            try {
+                const profileResponse = await fetch('https://localhost:7170/api/auth/get-profile', {
+                    method: 'GET',
+                    headers: {
+                        'Authorization': `Bearer ${token}`,
+                        'Content-Type': 'application/json'
+                    }
+                });
+
+                if (profileResponse.ok) {
+                    const userData = await profileResponse.json();
+                    document.getElementById('userFullName').innerHTML =
+                        `${userData.fullName} <i class="fa-solid fa-circle-check" title="Təsdiqlənmiş Hesab"></i>`;
+                    document.getElementById('userEmail').innerText = userData.email;
+
+                    if (userData.fullName) {
+                        document.getElementById('userAvatar').innerText = userData.fullName.charAt(0).toUpperCase();
+                    }
+
+                    document.getElementById('activeListingsCount').innerText = userData.activeListingsCount;
+                    document.getElementById('favoritesCount').innerText = userData.favoritesCount;
+                } else {
+                    localStorage.removeItem('damaz_token');
+                    window.location.href = 'auth.html';
+                    return;
+                }
+            } catch (error) {
+                console.error("Profil yüklənmədi:", error);
+            }
+
+            // 2. İstifadəçinin elanlarını (Mənim Elanlarım) çəkirik
+            try {
+                const listingsResponse = await fetch('https://localhost:7170/api/listings/my', {
+                    method: 'GET',
+                    headers: {
+                        'Authorization': `Bearer ${token}`,
+                        'Content-Type': 'application/json'
+                    }
+                });
+
+                if (listingsResponse.ok) {
+                    const listings = await listingsResponse.json();
+                    const container = document.getElementById('myListingsContainer');
+
+                    if (listings.length === 0) {
+                        container.innerHTML = `
+                                            <div class="empty-state">
+                                                <i class="fa-regular fa-folder-open"></i>
+                                                <h2>Hələ heç bir elan əlavə etməmisiniz</h2>
+                                                <p>Yeni elan yaradaraq satışa başlaya bilərsiniz.</p>
+                                            </div>
+                                        `;
+                    } else {
+                        container.innerHTML = listings.map(item => {
+                            let imgUrl = 'https://placehold.co/600x400/eeeeee/999999?text=Şəkil+Yoxdur';
+                            if (item.images && item.images.length > 0) {
+                                imgUrl = item.images[0].imageUrl || item.images[0].url || imgUrl;
+                            }
+                            return `
+                                            <div class="listing-card">
+                                                <img src="${imgUrl}" alt="Elan" class="card-img">
+                                                <div class="card-details">
+                                                    <span class="status status-active">Aktiv</span>
+                                                    <h3><a href="details.html?id=${item.id}" style="text-decoration: none; color: inherit;">${item.title}</a></h3>
+                                                    <div class="price">${item.price === 0 ? 'Pulsuz' : item.price + ' ₼'}</div>
+                                                    <div class="card-meta">
+                                                        <span><i class="fa-regular fa-clock"></i> ${new Date(item.createdAt).toLocaleDateString('az-AZ')}</span>
+                                                    </div>
+                                                </div>
+                                                <div class="card-actions">
+                                                    <button class="action-btn delete" onclick="deleteListing('${item.id}')" title="Sil"><i class="fa-solid fa-trash"></i></button>
+                                                </div>
+                                            </div>
+                                        `;
+                        }).join('');
+                    }
+                }
+            } catch (error) {
+                console.error("Elanlar yüklənmədi:", error);
+                document.getElementById('myListingsContainer').innerHTML = `
+                                    <div class="empty-state">
+                                        <i class="fa-solid fa-triangle-exclamation"></i>
+                                        <h2>Elanları yükləmək mümkün olmadı</h2>
+                                    </div>
+                                `;
+            }
+
+            // 3. YENİ: İstifadəçinin Sevimlilərini çəkirik
+            try {
+                const favResponse = await fetch('https://localhost:7170/api/Favorites', {
+                    method: 'GET',
+                    headers: {
+                        'Authorization': `Bearer ${token}`,
+                        'Content-Type': 'application/json'
+                    }
+                });
+
+                if (favResponse.ok) {
+                    const favorites = await favResponse.json();
+                    const favContainer = document.getElementById('favoritesContainer');
+
+                    if (favorites.length === 0) {
+                        favContainer.innerHTML = `
+                                            <div class="empty-state">
+                                                <i class="fa-regular fa-heart"></i>
+                                                <h2>Sevimlilər siyahısı boşdur</h2>
+                                                <p>Bəyəndiyiniz elanları bura əlavə edə bilərsiniz.</p>
+                                            </div>
+                                        `;
+                    } else {
+                        favContainer.innerHTML = favorites.map(item => {
+                            let imgUrl = 'https://placehold.co/600x400/eeeeee/999999?text=Şəkil+Yoxdur';
+                            if (item.images && item.images.length > 0) {
+                                imgUrl = item.images[0].imageUrl || item.images[0].url || imgUrl;
+                            }
+                            return `
+                                            <div class="listing-card">
+                                                <img src="${imgUrl}" alt="Elan" class="card-img">
+                                                <div class="card-details">
+                                                    <span class="status status-favorite"><i class="fa-solid fa-heart"></i> Sevimli</span>
+                                                    <h3><a href="details.html?id=${item.id}" style="text-decoration: none; color: inherit;">${item.title}</a></h3>
+                                                    <div class="price">${item.price === 0 ? 'Pulsuz' : item.price + ' ₼'}</div>
+                                                    <div class="card-meta">
+                                                        <span><i class="fa-solid fa-location-dot"></i> ${item.cityName || 'Məlumat yoxdur'}</span>
+                                                    </div>
+                                                </div>
+                                                <div class="card-actions">
+                                                    <button class="action-btn delete" onclick="removeFavoriteFromDashboard('${item.id}')" title="Sevimlilərdən çıxar"><i class="fa-solid fa-heart-crack"></i></button>
+                                                </div>
+                                            </div>
+                                        `;
+                        }).join('');
+                    }
+                }
+            } catch (error) {
+                console.error("Sevimlilər yüklənmədi:", error);
+                document.getElementById('favoritesContainer').innerHTML = `
+                                    <div class="empty-state">
+                                        <i class="fa-solid fa-triangle-exclamation"></i>
+                                        <h2>Sevimliləri yükləmək mümkün olmadı</h2>
+                                    </div>
+                                `;
+            }
+        });
+
+        // Elanı silmək funksiyası (Mənim Elanlarım)
+        async function deleteListing(id) {
+            if (!confirm("Bu elanı silmək istədiyinizə əminsinizmi?")) return;
+
+            const token = localStorage.getItem('damaz_token');
+            try {
+                const response = await fetch(`https://localhost:7170/api/listings/${id}`, {
+                    method: 'DELETE',
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+
+                if (response.ok) {
+                    alert("Elan uğurla silindi.");
+                    location.reload();
+                } else {
+                    alert("Silinmə zamanı xəta baş verdi.");
+                }
+            } catch (error) {
+                console.error("Xəta:", error);
+            }
+        }
+
+        // YENİ: Sevimlilərdən silmək funksiyası (Dashboard daxilində)
+        async function removeFavoriteFromDashboard(id) {
+            if (!confirm("Bu elanı sevimlilər siyahısından çıxartmaq istədiyinizə əminsinizmi?")) return;
+
+            const token = localStorage.getItem('damaz_token');
+            try {
+                const response = await fetch(`https://localhost:7170/api/Favorites/${id}`, {
+                    method: 'DELETE',
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+
+                if (response.ok) {
+                    alert("Elan sevimlilərdən silindi.");
+                    location.reload(); // Səhifəni yeniləyir ki siyahı təzələnsin
+                } else {
+                    alert("Xəta baş verdi.");
+                }
+            } catch (error) {
+                console.error("Xəta:", error);
+            }
+        }
+
+        function logout() {
+            localStorage.removeItem('damaz_token');
+            localStorage.removeItem('damaz_refresh_token');
+            window.location.href = 'auth.html';
+        }
+
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+
+            event.currentTarget.classList.add('active');
+            document.getElementById(tabId).classList.add('active');
+        }
+    </script>
+</body>
+</html>

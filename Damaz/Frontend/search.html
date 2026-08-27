@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Axtarış Nəticələri - Damaz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0a3a2a;
+            --primary-light: #165c45;
+            --accent: #d4af37;
+            --accent-hover: #b8962c;
+            --bg-light: #f8fafc;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+            --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+            --shadow-md: 0 10px 15px -3px rgba(0,0,0,0.1);
+            --border-radius: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h1, h2, h3, .brand-name {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Header (Sadələşdirilmiş Navbar) */
+        header {
+            background-color: var(--card-bg);
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--primary);
+        }
+
+            .logo i {
+                font-size: 24px;
+                color: var(--accent);
+            }
+
+        .brand-name {
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        /* Axtarış Layout (Sol menyu və Sağ nəticələr) */
+        .search-layout {
+            max-width: 1300px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+            display: flex;
+            gap: 2rem;
+            width: 100%;
+            align-items: flex-start;
+        }
+
+        /* --- SOL PANEL: FİLTRLƏR --- */
+        .sidebar {
+            width: 280px;
+            background: var(--card-bg);
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            flex-shrink: 0;
+            position: sticky;
+            top: 5rem;
+        }
+
+        .filter-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+            .filter-header h2 {
+                font-size: 1.2rem;
+                font-family: 'Inter', sans-serif;
+                color: var(--primary);
+            }
+
+        .reset-btn {
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: 0.2s;
+        }
+
+            .reset-btn:hover {
+                color: var(--accent);
+            }
+
+        .filter-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .filter-title {
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+            font-size: 0.95rem;
+            display: block;
+        }
+
+        .filter-control {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            background: #fafafa;
+            font-family: inherit;
+            outline: none;
+            transition: 0.3s;
+        }
+
+            .filter-control:focus {
+                border-color: var(--accent);
+            }
+
+        .price-inputs {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+            .price-inputs input {
+                width: 100%;
+                padding: 0.6rem;
+                border: 1px solid var(--border-color);
+                border-radius: 6px;
+                outline: none;
+            }
+
+            .price-inputs span {
+                color: var(--text-muted);
+                font-size: 0.9rem;
+            }
+
+        .radio-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .radio-label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            color: var(--text-muted);
+        }
+
+            .radio-label input[type="radio"] {
+                accent-color: var(--primary);
+                transform: scale(1.1);
+            }
+
+        .btn-filter {
+            width: 100%;
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 0.8rem;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 1rem;
+        }
+
+            .btn-filter:hover {
+                background: var(--primary-light);
+            }
+
+        /* --- SAĞ PANEL: NƏTİCƏLƏR --- */
+        .results-container {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .results-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            background: var(--card-bg);
+            padding: 1rem 1.5rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .results-info h1 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.2rem;
+            color: var(--text-dark);
+        }
+
+        .results-info span {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            font-weight: normal;
+        }
+
+        .sort-select {
+            padding: 0.5rem 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            background: #fafafa;
+            font-family: inherit;
+            color: var(--text-dark);
+            outline: none;
+        }
+
+        /* Nəticə Kartları (Grid) */
+        .listings-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: 0.3s;
+            position: relative;
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+        }
+
+            .card:hover {
+                transform: translateY(-5px);
+                box-shadow: var(--shadow-md);
+            }
+
+        .card-img-wrapper {
+            position: relative;
+            width: 100%;
+            height: 200px;
+        }
+
+        .card-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .btn-favorite {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: rgba(255,255,255,0.9);
+            border: none;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+            .btn-favorite:hover {
+                color: #ef4444;
+            }
+
+            .btn-favorite.active {
+                color: #ef4444;
+            }
+
+        .card-body {
+            padding: 1.2rem;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .card-category {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-title {
+            font-size: 1.05rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+            line-height: 1.4;
+            flex: 1;
+        }
+
+        .card-price {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            padding-top: 0.8rem;
+        }
+
+        /* Pagination */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 3rem;
+        }
+
+        .page-btn {
+            width: 40px;
+            height: 40px;
+            border: 1px solid var(--border-color);
+            background: white;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: var(--text-dark);
+            transition: 0.2s;
+            font-weight: 500;
+        }
+
+            .page-btn:hover {
+                background: var(--bg-light);
+                border-color: var(--primary);
+            }
+
+            .page-btn.active {
+                background: var(--primary);
+                color: white;
+                border-color: var(--primary);
+            }
+
+        /* Mobil üçün Filtr Düyməsi */
+        .mobile-filter-btn {
+            display: none;
+            width: 100%;
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 1rem;
+            border-radius: 8px;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            cursor: pointer;
+        }
+
+        @media (max-width: 992px) {
+            .search-layout {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+                display: none;
+                position: static;
+            }
+
+                .sidebar.show {
+                    display: block;
+                }
+
+            .mobile-filter-btn {
+                display: block;
+            }
+
+            .results-top {
+                flex-direction: column;
+                gap: 1rem;
+                align-items: flex-start;
+            }
+
+            .sort-select {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-crown"></i>
+                <span class="brand-name">Damaz</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="search-layout">
+
+        <!-- MOBİL FİLTR DÜYMƏSİ -->
+        <button class="mobile-filter-btn" onclick="toggleFilters()">
+            <i class="fa-solid fa-sliders"></i> Filtrləri Göstər / Gizlət
+        </button>
+
+        <!-- SOL PANEL (SIDEBAR) -->
+        <aside class="sidebar" id="filterSidebar">
+            <form id="filterForm" onsubmit="applyFilters(event)">
+                <div class="filter-header">
+                    <h2>Filtrlər</h2>
+                    <button type="reset" class="reset-btn">Təmizlə</button>
+                </div>
+
+                <div class="filter-group">
+                    <label class="filter-title">Kateqoriya</label>
+                    <select class="filter-control" name="category" id="searchCategorySelect">
+                        <option value="">Yüklənir...</option>
+                        <!-- API-dən dinamik dolacaq -->
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label class="filter-title">Qiymət (AZN)</label>
+                    <div class="price-inputs">
+                        <input type="number" name="minPrice" placeholder="Min" min="0">
+                        <span>-</span>
+                        <input type="number" name="maxPrice" placeholder="Maks" min="0">
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label class="filter-title">Cins</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="" checked> Fərq etməz
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="male"> Erkək
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="female"> Dişi
+                        </label>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label class="filter-title">Yaş Aralığı</label>
+                    <select class="filter-control" name="age">
+                        <option value="">Fərq etməz</option>
+                        <option value="0-6">0 - 6 ay</option>
+                        <option value="6-12">6 ay - 1 yaş</option>
+                        <option value="1+">1 yaşdan yuxarı</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-filter">Axtar <i class="fa-solid fa-magnifying-glass"></i></button>
+            </form>
+        </aside>
+
+        <!-- SAĞ PANEL (NƏTİCƏLƏR) -->
+        <section class="results-container">
+
+            <div class="results-top">
+                <div class="results-info">
+                    <h1>Axtarış Nəticələri <span>(Nümunə Elanlar)</span></h1>
+                </div>
+                <select class="sort-select" onchange="sortResults(this.value)">
+                    <option value="newest">Ən yenilər</option>
+                    <option value="price_asc">Ucuzdan bahaya</option>
+                    <option value="price_desc">Bahadan ucuza</option>
+                </select>
+            </div>
+
+            <div class="listings-grid" id="listingsGrid">
+                <div class="empty-state" style="grid-column: 1 / -1; text-align: center; padding: 4rem 2rem; color: var(--text-muted);">
+                    <i class="fa-solid fa-spinner fa-spin" style="font-size: 3rem; color: #ccc; margin-bottom: 1rem;"></i>
+                    <h3>Nəticələr yüklənir...</h3>
+                </div>
+            </div>
+
+            <!-- Pagination (Səhifələmə) - Hələlik gizlədilib -->
+            <div class="pagination" id="paginationControls" style="display: none;">
+                <button class="page-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="page-btn active">1</button>
+                <button class="page-btn"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script>
+        let allListings = [];
+
+        // Mobil görünüşdə filtrləri açıb-bağlamaq üçün
+        function toggleFilters() {
+            const sidebar = document.getElementById('filterSidebar');
+            sidebar.classList.toggle('show');
+        }
+
+        function toggleFavorite(event, btn) {
+            event.stopPropagation();
+            btn.classList.toggle('active');
+            alert('Seçilmişlərə əlavə edildi!');
+        }
+
+        // Form submit olanda filterleri tetbiq edirik
+        function applyFilters(e) {
+            if(e) e.preventDefault();
+            renderListings();
+        }
+
+        function sortResults(sortValue) {
+            renderListings(sortValue);
+        }
+
+        // Kateqoriyaları API-dən gətiririk
+        async function loadFilterCategories() {
+            try {
+                const response = await fetch('https://localhost:7170/api/categories');
+                if (response.ok) {
+                    const categories = await response.json();
+                    const categorySelect = document.getElementById('searchCategorySelect');
+
+                    categorySelect.innerHTML = '<option value="">Bütün heyvanlar</option>';
+
+                    categories.forEach(category => {
+                        if (category.subCategories && category.subCategories.length > 0) {
+                            let optGroup = document.createElement('optgroup');
+                            optGroup.label = category.name;
+                            category.subCategories.forEach(sub => {
+                                let option = document.createElement('option');
+                                option.value = sub.id;
+                                option.textContent = sub.name;
+                                optGroup.appendChild(option);
+                            });
+                            categorySelect.appendChild(optGroup);
+                        } else {
+                            let option = document.createElement('option');
+                            option.value = category.id;
+                            option.textContent = category.name;
+                            categorySelect.appendChild(option);
+                        }
+                    });
+
+                    // URL-dən "category" parametrini oxuyub avtomatik seçirik
+                    const urlParams = new URLSearchParams(window.location.search);
+                    const categoryId = urlParams.get('category');
+                    if (categoryId) {
+                        categorySelect.value = categoryId;
+                    }
+                }
+            } catch (error) {
+                console.error("Filtr kateqoriyaları yüklənmədi:", error);
+            }
+        }
+
+        // API-dən bütün elanları gətiririk
+        async function fetchListings() {
+            try {
+                const response = await fetch('https://localhost:7170/api/Listings');
+                if (response.ok) {
+                    allListings = await response.json();
+                    renderListings();
+                } else {
+                    document.getElementById('listingsGrid').innerHTML = '<div class="empty-state" style="color: red; grid-column: 1/-1;">Elanları yükləyərkən xəta baş verdi.</div>';
+                }
+            } catch (error) {
+                console.error("Elanlar yüklənmədi:", error);
+                document.getElementById('listingsGrid').innerHTML = '<div class="empty-state" style="color: red; grid-column: 1/-1;">Serverlə əlaqə kəsildi.</div>';
+            }
+        }
+
+        function renderListings(sortValue = document.querySelector('.sort-select').value) {
+            const grid = document.getElementById('listingsGrid');
+            const urlParams = new URLSearchParams(window.location.search);
+            const queryKw = urlParams.get('q') ? urlParams.get('q').toLowerCase() : '';
+            const queryCity = urlParams.get('city');
+            
+            const formData = new FormData(document.getElementById('filterForm'));
+            const filterCategory = formData.get('category');
+            const filterMinPrice = parseFloat(formData.get('minPrice'));
+            const filterMaxPrice = parseFloat(formData.get('maxPrice'));
+            const filterGender = formData.get('gender'); // male, female
+            const filterAge = formData.get('age');
+
+            let filtered = allListings.filter(listing => {
+                let match = true;
+                
+                // Keyword axtarishi (basliq ve ya izah)
+                if(queryKw && !(listing.title.toLowerCase().includes(queryKw) || listing.description.toLowerCase().includes(queryKw))) match = false;
+                
+                // Şəhər (URL-dən)
+                if(queryCity && listing.cityId != queryCity) match = false;
+                
+                // Kateqoriya
+                if(filterCategory && listing.categoryId != filterCategory) match = false;
+                
+                // Qiymət
+                if(!isNaN(filterMinPrice) && listing.price < filterMinPrice) match = false;
+                if(!isNaN(filterMaxPrice) && listing.price > filterMaxPrice) match = false;
+                
+                // Cins (backend-de Gender: 1=erkek, 2=disi)
+                if(filterGender === 'male' && listing.gender !== 1) match = false;
+                if(filterGender === 'female' && listing.gender !== 2) match = false;
+                
+                // Yaş (backend-de AgeValue ve AgeUnit. 1=ay, 2=il)
+                if (filterAge) {
+                    let totalMonths = listing.ageUnit === 2 ? listing.ageValue * 12 : listing.ageValue;
+                    if (filterAge === '0-6' && totalMonths > 6) match = false;
+                    if (filterAge === '6-12' && (totalMonths <= 6 || totalMonths > 12)) match = false;
+                    if (filterAge === '1+' && totalMonths <= 12) match = false;
+                }
+                
+                return match;
+            });
+
+            // Sort
+            if(sortValue === 'price_asc') {
+                filtered.sort((a,b) => a.price - b.price);
+            } else if(sortValue === 'price_desc') {
+                filtered.sort((a,b) => b.price - a.price);
+            } else {
+                // newest
+                filtered.sort((a,b) => new Date(b.createdAt) - new Date(a.createdAt));
+            }
+
+            grid.innerHTML = '';
+            
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="empty-state" style="grid-column: 1 / -1; text-align: center; padding: 4rem 2rem; color: var(--text-muted); border: 1px dashed #ccc; border-radius: var(--border-radius);">
+                        <i class="fa-solid fa-magnifying-glass" style="font-size: 3rem; color: #ccc; margin-bottom: 1rem;"></i>
+                        <h3>Uyğun elan tapılmadı</h3>
+                        <p>Axtarış meyarlarını dəyişib yenidən cəhd edin.</p>
+                    </div>`;
+                return;
+            }
+
+            filtered.forEach(listing => {
+                let imageUrl = 'https://placehold.co/600x400/eeeeee/999999?text=Şəkil+Yoxdur';
+                if (listing.images && listing.images.length > 0) {
+                    imageUrl = listing.images[0].imageUrl || listing.images[0].url || imageUrl;
+                }
+                
+                const imageTag = `<img src="${imageUrl}" alt="${listing.title}" class="card-img" onerror="this.src='https://placehold.co/600x400/eeeeee/999999?text=Şəkil+Yoxdur'">`;
+
+                const priceDisplay = listing.price === 0 ? '<span style="color: #10b981;">Pulsuz</span>' : `${listing.price} ₼`;
+                const dateObj = new Date(listing.createdAt);
+                const dateDisplay = dateObj.toLocaleDateString('az-AZ');
+                const categoryName = listing.categoryName || 'KATEQORİYA';
+                const cityName = listing.cityName || 'Məlumat yoxdur';
+
+                const cardHtml = `
+                    <article class="card" onclick="window.location.href='details.html?id=${listing.id}'" style="cursor: pointer;">
+                        <div class="card-img-wrapper">
+                            ${imageTag}
+                            <button class="btn-favorite" onclick="toggleFavorite(event, this)" title="Sevimlilərə əlavə et">
+                                <i class="fa-solid fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-category">${categoryName}</span>
+                            <h3 class="card-title">${listing.title}</h3>
+                            <div class="card-price">${priceDisplay}</div>
+                            <div class="card-footer">
+                                <span><i class="fa-solid fa-location-dot"></i> ${cityName}</span>
+                                <span>${dateDisplay}</span>
+                            </div>
+                        </div>
+                    </article>
+                `;
+                grid.innerHTML += cardHtml;
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            loadFilterCategories().then(() => {
+                fetchListings();
+            });
+        });
+    </script>
+</body>
+</html>
